@@ -5,9 +5,9 @@
 <p align="center">Put your folders on the Windows desktop. View photos, videos and documents, and play music, right where they are.</p>
 
 <p align="center">
-  <a href="https://github.com/Fillarus/portal/releases/latest/download/Portal-Pro-Setup.exe"><b>Download Portal Pro</b></a> ·
+  <a href="https://github.com/Fillarus/portal/raw/main/download/Portal-Pro-Setup.exe"><b>Download Portal Pro</b></a> ·
   <a href="#install">How to install</a> ·
-  <a href="https://github.com/Fillarus/portal/releases">All releases</a>
+  <a href="RELEASE-NOTES.md">Release notes</a>
 </p>
 
 ![Five kinds of portal together on one desktop](images/portal-pro.jpg)
@@ -28,12 +28,12 @@ The narration is in Vietnamese. The clip and the pictures on this page are illus
 
 | App | Use it to | Download |
 |---|---|---|
-| **Portal Pro** | Do everything below | [Portal-Pro-Setup.exe](https://github.com/Fillarus/portal/releases/latest/download/Portal-Pro-Setup.exe) |
-| Portal | Open folders, files and shortcuts | [Portal-Setup.exe](https://github.com/Fillarus/portal/releases/latest/download/Portal-Setup.exe) |
-| Portal Images | View photos and slideshows | [Portal-Images-Setup.exe](https://github.com/Fillarus/portal/releases/latest/download/Portal-Images-Setup.exe) |
-| Portal Video | Watch videos and view photos | [Portal-Video-Setup.exe](https://github.com/Fillarus/portal/releases/latest/download/Portal-Video-Setup.exe) |
-| Portal Doc | Read text, Word, Excel, PowerPoint and PDF files | [Portal-Doc-Setup.exe](https://github.com/Fillarus/portal/releases/latest/download/Portal-Doc-Setup.exe) |
-| Portal Music | Play music | [Portal-Music-Setup.exe](https://github.com/Fillarus/portal/releases/latest/download/Portal-Music-Setup.exe) |
+| **Portal Pro** | Do everything below | [Portal-Pro-Setup.exe](https://github.com/Fillarus/portal/raw/main/download/Portal-Pro-Setup.exe) |
+| Portal | Open folders, files and shortcuts | [Portal-Setup.exe](https://github.com/Fillarus/portal/raw/main/download/Portal-Setup.exe) |
+| Portal Images | View photos and slideshows | [Portal-Images-Setup.exe](https://github.com/Fillarus/portal/raw/main/download/Portal-Images-Setup.exe) |
+| Portal Video | Watch videos and view photos | [Portal-Video-Setup.exe](https://github.com/Fillarus/portal/raw/main/download/Portal-Video-Setup.exe) |
+| Portal Doc | Read text, Word, Excel, PowerPoint and PDF files | [Portal-Doc-Setup.exe](https://github.com/Fillarus/portal/raw/main/download/Portal-Doc-Setup.exe) |
+| Portal Music | Play music | [Portal-Music-Setup.exe](https://github.com/Fillarus/portal/raw/main/download/Portal-Music-Setup.exe) |
 
 ## The five kinds of portal
 
