@@ -16,6 +16,8 @@ Draw a frame on your desktop and pick a folder. Everything in that folder shows 
 
 Free, under 1 MB per installer, no administrator rights needed. The apps are available in English and Vietnamese.
 
+**New in Portal Pro 1.7:** hide any portal and bring it back with **Win+Shift+P**. See the [release notes](RELEASE-NOTES.md).
+
 ## Watch the 30-second intro (voice: elevenlabs.io)
 
 [![Play the Portal intro clip](images/clip.jpg)](portal-gioi-thieu.mp4)
@@ -67,6 +69,7 @@ Portal starts with Windows. You can turn that off in the tray menu.
 ## Tips
 
 - **Layering:** right-click a frame's title to keep it at the bottom, let it float like a normal window, or keep it always on top.
+- **Hide a portal (Portal Pro):** right-click its title, open **Hide this portal**, and choose whether its preview pane hides too. To bring it back, press **Win+Shift+P**, release, then press a number within 2 seconds: **1** Portal, **2** Doc, **3** Music, **4** Images, **5** Video. Do the same to hide it again.
 - **Arrow keys:** click a portal, then use the arrow keys to select another file.
 - **Dropping files into a portal** **moves** them into that portal's folder. It does not copy them.
 - **Dragging files out of a portal** **moves** them when you drop them on the desktop or in a folder. Dropping them into an app such as Lightroom or CapCut leaves the original where it is. Hold **Ctrl** while dragging to a folder to copy instead.
