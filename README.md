@@ -16,7 +16,7 @@ Draw a frame on your desktop and pick a folder. Everything in that folder shows 
 
 Free, under 1 MB, no administrator rights needed. Available in English and Vietnamese.
 
-**New in Portal Pro 1.11:** a built-in PDF viewer and photos in Portal Doc, plus delete, rename and undo right on a portal. See the [release notes](RELEASE-NOTES.md).
+**New in Portal Pro 1.12:** a built-in PDF viewer and photos in Portal Doc, plus delete, rename and undo right on a portal. See the [release notes](RELEASE-NOTES.md).
 
 ## Watch the 30-second intro (voice: elevenlabs.io)
 

@@ -1,8 +1,22 @@
 # Release notes
 
+## 26 December 2026: Portal Pro 1.12
+
+[Download Portal Pro 1.12](https://github.com/Fillarus/portal/raw/main/download/Portal-Pro-Setup.exe). It includes everything in 1.11 below.
+
+- Photos in Portal Doc no longer sit on a solid beige background. The pane shows through around them, as in Portal Images, and around PDF pages too.
+- Drag the empty area around a photo to move the pane, or drag the photo itself to drag the file.
+
+**Updating:** run the new installer over the old version. It closes the running app, and your portals are kept.
+
+**SHA-256**
+```
+d1c9ccc44d232665a58a4cc5bb51c4d92753ab47cf6af46c85253a92b691af0e  Portal-Pro-Setup.exe
+```
+
 ## 26 December 2026: Portal Pro 1.11
 
-[Download Portal Pro 1.11](https://github.com/Fillarus/portal/raw/main/download/Portal-Pro-Setup.exe). These notes cover everything since 1.7.
+These notes cover everything since 1.7.
 
 **The shortcut to bring portals back is now Win+Shift+O**, instead of Win+Shift+P. Then press 1 to 5 within 2 seconds, with or without Win and Shift still held.
 
@@ -28,11 +42,6 @@
 **Updating:** run the new installer over the old version. It closes the running app, and your portals are kept.
 
 **Testing:** this update has been used on one real Windows PC so far, and most features were also checked in an emulated Windows environment (Wine). Try deleting and moving with unimportant files first.
-
-**SHA-256**
-```
-0e36f30744a8574167c978aa366b2918a8ecbe7d29f5f7f54230d3ebdea8c79e  Portal-Pro-Setup.exe
-```
 
 ## 25 December 2026: Portal Pro 1.7
 
