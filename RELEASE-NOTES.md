@@ -1,18 +1,35 @@
 # Release notes
 
-## 26 December 2026: Portal Pro 1.12
+## 29 December 2026: Portal Pro 1.16
 
-[Download Portal Pro 1.12](https://github.com/Fillarus/portal/raw/main/download/Portal-Pro-Setup.exe). It includes everything in 1.11 below.
+[Download Portal Pro 1.16](https://github.com/Fillarus/portal/raw/main/download/Portal-Pro-Setup.exe). These notes cover everything since 1.12.
 
-- Photos in Portal Doc no longer sit on a solid beige background. The pane shows through around them, as in Portal Images, and around PDF pages too.
-- Drag the empty area around a photo to move the pane, or drag the photo itself to drag the file.
+**Select several files at once**
+- **Ctrl** and click adds or removes one file. **Shift** and click selects a range.
+- Drag the group to the desktop, a folder, another portal or another app. **Delete** and **Ctrl+Z** work on the whole group.
+- Selecting this way doesn't interrupt the music or video that is playing.
+
+**Colors for each portal**
+- Right-click an empty spot in a portal and open **Portal color**. There are 13 new themes, plus the original colors of the five kinds of portal, which any portal can now use.
+- Choose **Glass**, **Medium** or **Solid** at the bottom of the list. The menu stays open so you can try different themes.
+- Folders, the selected file, the preview pane and the player buttons follow the theme. Existing portals keep their original color until you change it.
+
+**New portal menu**
+- A portal's right-click menu now matches its color, and the layer options are grouped in **Layer of this portal**.
 
 **Updating:** run the new installer over the old version. It closes the running app, and your portals are kept.
 
+**Testing:** 1.16 is installed and running on one real Windows PC. Its features were mostly checked in an emulated Windows environment (Wine). Try moving or deleting several files at once with unimportant files first.
+
 **SHA-256**
 ```
-d1c9ccc44d232665a58a4cc5bb51c4d92753ab47cf6af46c85253a92b691af0e  Portal-Pro-Setup.exe
+39f67aaabf2d7006f58d16e389acf913e0b839fbdf63815799288612bc9a45b8  Portal-Pro-Setup.exe
 ```
+
+## 26 December 2026: Portal Pro 1.12
+
+- Photos in Portal Doc no longer sit on a solid beige background. The pane shows through around them, as in Portal Images, and around PDF pages too.
+- Drag the empty area around a photo to move the pane, or drag the photo itself to drag the file.
 
 ## 26 December 2026: Portal Pro 1.11
 
