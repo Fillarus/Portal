@@ -18,11 +18,11 @@ Free. The installer is under 1 MB and needs no administrator rights. Available i
 
 **Want something lighter?** Portal Pro includes everything. If you only need one kind of portal, such as Images or Music, email **farofillarus@gmail.com** and ask for its separate, lighter version.
 
-## Watch the 30-second intro (voice: elevenlabs.io)
+## Watch Portal Pro in action
 
-[![Play the Portal intro clip](images/clip.jpg)](portal-gioi-thieu.mp4)
+[![Play the Portal Pro video](images/clip.jpg)](portal-pro-intro.mp4)
 
-The narration is in Vietnamese. The clip and the pictures on this page are illustrations of the interface.
+An 86-second tour in English, recorded with the real app on Windows. If it doesn't play in your browser, [download the video](https://github.com/Fillarus/portal/raw/main/portal-pro-intro.mp4). The other pictures on this page are illustrations.
 
 ## Five kinds of portal in one app
 
